@@ -1,0 +1,191 @@
+{
+ "udsnit": {
+  "plads": [
+   377,
+   232,
+   673,
+   442
+  ],
+  "plads_smal": [
+   435,
+   260,
+   590,
+   426
+  ]
+ },
+ "note": "Midlertidigt kort. Punkter mærket ca er sat efter luftfotos og festivalens eget kort fra 2023. Det endelige kort tegnes efter årets pladstegning.",
+ "viewBox": [
+  0,
+  0,
+  1235,
+  1105
+ ],
+ "kredit": "Kortdata © OpenStreetMap-bidragydere",
+ "punkter": [
+  {
+   "id": "plads",
+   "navn": "Festivalpladsen",
+   "tekst": "Søgade 29 ved Tange Sø. Tryk for at se pladsen tæt på.",
+   "ll": [
+    56.3137,
+    9.5858
+   ],
+   "vis": "ude",
+   "vigtig": true,
+   "x": 512,
+   "y": 343,
+   "xp": 41.5,
+   "yp": 31.0
+  },
+  {
+   "id": "soescenen",
+   "navn": "Søscenen",
+   "tekst": "Den store scene med ryggen til søen.",
+   "ll": [
+    56.31395,
+    9.58503
+   ],
+   "vis": "inde",
+   "ca": true,
+   "vigtig": true,
+   "lab": "u",
+   "x": 465,
+   "y": 315,
+   "xp": 37.65,
+   "yp": 28.5
+  },
+  {
+   "id": "skovscenen",
+   "navn": "Skovscenen",
+   "tekst": "Scenen op mod træerne i den anden ende af pladsen.",
+   "ll": [
+    56.31346,
+    9.58655
+   ],
+   "vis": "inde",
+   "ca": true,
+   "x": 559,
+   "y": 369,
+   "xp": 45.25,
+   "yp": 33.4
+  },
+  {
+   "id": "tawoel",
+   "navn": "TAWØL-baren",
+   "tekst": "Danmarks smukkeste bar, ude i søen.",
+   "ll": [
+    56.31424,
+    9.58562
+   ],
+   "vis": "inde",
+   "ca": true,
+   "x": 501,
+   "y": 283,
+   "xp": 40.6,
+   "yp": 25.6
+  },
+  {
+   "id": "strand",
+   "navn": "Stranden",
+   "tekst": "Sand, liggestole og strandbar ved siden af Søscenen.",
+   "ll": [
+    56.31411,
+    9.58522
+   ],
+   "vis": "inde",
+   "ca": true,
+   "x": 477,
+   "y": 297,
+   "xp": 38.6,
+   "yp": 26.9
+  },
+  {
+   "id": "hind",
+   "navn": "Handicapindgang",
+   "tekst": "Fører direkte ind på pladsen. 200 m fra handicapparkeringen.",
+   "ll": [
+    56.31318,
+    9.58655
+   ],
+   "vis": "inde",
+   "ca": true,
+   "x": 559,
+   "y": 400,
+   "xp": 45.25,
+   "yp": 36.2
+  },
+  {
+   "id": "hp",
+   "navn": "Handicapparkering",
+   "tekst": "200 m til handicapindgangen.",
+   "ll": [
+    56.3121702,
+    9.5836526
+   ],
+   "vis": "altid",
+   "ca": true,
+   "x": 380,
+   "y": 512,
+   "xp": 30.76,
+   "yp": 46.3
+  },
+  {
+   "id": "camping",
+   "navn": "Camping og AIKC",
+   "tekst": "Ans Idræts- og Kulturcenter, Ans Søpark 30. Camping 100 m fra pladsen. Bus kl. 00.30 til Viborg, Kjellerup og Hammel.",
+   "ll": [
+    56.31145,
+    9.588
+   ],
+   "vis": "altid",
+   "x": 648,
+   "y": 591,
+   "xp": 52.5,
+   "yp": 53.5
+  },
+  {
+   "id": "bus",
+   "navn": "Ans Rutebilstation",
+   "tekst": "Bus kl. 00.30 til Silkeborg og Bjerringbro.",
+   "ll": [
+    56.3088,
+    9.59213
+   ],
+   "vis": "altid",
+   "x": 903,
+   "y": 884,
+   "xp": 73.15,
+   "yp": 80.0
+  }
+ ],
+ "veje": {
+  "Århusvej": [
+   1027,
+   718
+  ],
+  "Vestre Langgade": [
+   700,
+   804
+  ],
+  "Markedsgade": [
+   631,
+   861
+  ],
+  "Søgade": [
+   1111,
+   657
+  ],
+  "Ans Søpark": [
+   524,
+   569
+  ],
+  "Handal": [
+   -251,
+   52
+  ],
+  "Østre Langgade": [
+   917,
+   970
+  ]
+ }
+}
